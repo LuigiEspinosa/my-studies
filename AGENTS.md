@@ -3,7 +3,7 @@
 
 # my-studies
 
-Markdown study notes for 21 finished resources across 5 platforms, kept as an Obsidian vault. The sibling `my-studies-code/` holds the code written alongside them, and the contract joining the two is specced at `../my-studies-code/docs/specs/study-repo-linkage/`.
+Markdown study notes for 25 resources across 6 platforms (run `studylink status` for current counts), kept as an Obsidian vault. The sibling `my-studies-code/` holds the code written alongside them, and the contract joining the two is specced at `../my-studies-code/docs/specs/study-repo-linkage/`.
 
 ## Policy
 
