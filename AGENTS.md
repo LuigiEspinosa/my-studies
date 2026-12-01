@@ -9,7 +9,7 @@ Markdown study notes for 21 finished resources across 5 platforms, kept as an Ob
 
 - Never add `devDependencies` or run `npm install` here. Obsidian indexes the whole vault folder and has no true ignore mechanism, so a `node_modules` tree degrades it. Add tooling as an `npx -y <pkg>@<pinned-version>` script instead.
 - Never move or rename a note. The platform-first layout is frozen, and slugs are derived from it at migration time and then never change.
-- Never add frontmatter to a note by hand. Story 6 of the linkage spec generates it for all 121 notes in one reviewable diff.
+- Author frontmatter for a new note by hand, following `frontmatter-schema.md` in the linkage spec. Never run `studylink migrate`: it was a one-shot pass (commit `d1ad5c9`, 2026-08-22) that derives dates from git history, which a new note does not have.
 - Never introduce git submodules between this repo and `my-studies-code`. Reciprocal submodules were tried here and torn out; linkage is convention plus generation only.
 - Keep both repos checked out as siblings under one parent. Relative cross-repo paths in note frontmatter resolve through it.
 - Commit with a subject line only: single `-m`, no body, no trailers, for any author including agents.
