@@ -27,5 +27,6 @@ To attack or defend any technology, you first need to understand what powers it.
 - [Inside a Computer System](Inside%20a%20Computer%20System.md)
 - [Computer Types](./Computer%20Types.md)
 - [Client-Server Basics](Client-Server%20Basics.md)
+- [Virtualisation Basics](Virtualisation%20Basics.md)
 
 <!-- studylink:end -->
