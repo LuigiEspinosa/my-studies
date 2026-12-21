@@ -3,7 +3,7 @@
 
 # my-studies
 
-Markdown study notes for 27 resources across 6 platforms (run `studylink status` for current counts), kept as an Obsidian vault. The sibling `my-studies-code/` holds the code written alongside them, and the contract joining the two is specced at `../my-studies-code/docs/specs/study-repo-linkage/`.
+Markdown study notes kept as an Obsidian vault. The sibling `my-studies-code/` holds the code written alongside them, and the contract joining the two is specced at `../my-studies-code/docs/specs/study-repo-linkage/`.
 
 ## Policy
 
@@ -29,3 +29,5 @@ Markdown study notes for 27 resources across 6 platforms (run `studylink status`
 - Never infer from file or commit dates whether a course was finished. Timestamps show only that nothing is happening, never why. `status` is human-authored; `stalled` is derived and never stored.
 
 <!-- /bmad:context -->
+
+The vault holds 27 resources across 6 platforms. Run `studylink status` for current counts.
