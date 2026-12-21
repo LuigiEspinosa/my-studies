@@ -13,5 +13,6 @@ kind: platform
 - [Escuela de Ciberseguridad](./Escuela%20de%20Ciberseguridad/README.md)
 - [Escuela de Desarrollo Web](./Escuela%20de%20Desarrollo%20Web/README.md)
 - [Escuela de Negocios](./Escuela%20de%20Negocios/README.md)
+- [Others](./Others/README.md)
 
 <!-- studylink:end -->
