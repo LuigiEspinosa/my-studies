@@ -28,5 +28,6 @@ To attack or defend any technology, you first need to understand what powers it.
 - [Computer Types](./Computer%20Types.md)
 - [Client-Server Basics](Client-Server%20Basics.md)
 - [Virtualisation Basics](Virtualisation%20Basics.md)
+- [Cloud Computing Fundamentals](Cloud%20Computing%20Fundamentals.md)
 
 <!-- studylink:end -->
