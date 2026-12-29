@@ -30,4 +30,8 @@ To attack or defend any technology, you first need to understand what powers it.
 - [Virtualisation Basics](Virtualisation%20Basics.md)
 - [Cloud Computing Fundamentals](Cloud%20Computing%20Fundamentals.md)
 
+## Section 3 - Operating Systems Basics
+
+- [Operating Systems - Introduction](Operating%20Systems%20-%20Introduction.md)
+
 <!-- studylink:end -->
